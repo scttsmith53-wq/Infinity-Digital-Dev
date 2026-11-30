@@ -26,10 +26,17 @@ function redirectToPath(request: NextRequest, pathname: string) {
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
-  // next.config sets skipTrailingSlashRedirect so the demo directory is not
-  // stripped. Reproduce that 308 for every other path, before the www hop,
-  // which is when Next's own redirect used to run.
-  if (pathname.length > 1 && pathname.endsWith('/') && pathname !== `${DEMO_DIR}/`) {
+  // Both directory URLs 308 to index.html. Relative assets resolve from that
+  // file URL. Amplify does not apply a beforeFiles rewrite to public files,
+  // so the directory path itself 404s there.
+  if (pathname === DEMO_DIR || pathname === `${DEMO_DIR}/`) {
+    return redirectToPath(request, `${DEMO_DIR}/index.html`)
+  }
+
+  // next.config sets skipTrailingSlashRedirect so the check above can see the
+  // demo directory. Reproduce that 308 for every other path, before the www
+  // hop, which is when Next's own redirect used to run.
+  if (pathname.length > 1 && pathname.endsWith('/')) {
     return redirectToPath(request, pathname.slice(0, -1))
   }
 
@@ -43,12 +50,6 @@ export function middleware(request: NextRequest) {
       status: 301,
       headers: { Location: location },
     })
-  }
-
-  // The slashless URL would serve the same HTML, but relative links would
-  // resolve against /demos/. Send the browser to the trailing-slash URL.
-  if (pathname === DEMO_DIR) {
-    return redirectToPath(request, `${DEMO_DIR}/`)
   }
 
   return NextResponse.next()
