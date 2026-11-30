@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | Sample shop | Draft demo v3</title>
+  <meta name="description" content="Sample product listing for the Breakthrough Fitness and Nutrition draft shop. Payments are not live.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#05070C">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Product | Sample shop | Draft demo v3">
+  <meta property="og:description" content="Sample product listing for the Breakthrough Fitness and Nutrition draft shop. Payments are not live.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="draft-banner" role="status">
+    <strong>Draft demo v3</strong> for review. Booking, payments, and the client app are labeled as coming at launch. This is not the live site.
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="brand">Breakthrough</span>
+        <span class="sub">Fitness and Nutrition</span>
+      </a>
+      <div class="header-tools">
+        <a class="nav-cart" href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#offer">Coaching</a>
+        <a href="index.html#for">Who it’s for</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#app">Planned tools</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary btn-nav" href="index.html#consult">Book a free consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="product-page">
+      <p id="product-missing" class="section intro" hidden>That sample product was not found. <a href="shop.html">Return to the shop</a>.</p>
+      
+      <article class="product-detail" data-product="bbb" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/bbb.svg" alt="Sample program cover graphic for Build Back Better online coaching, with the Breakthrough wordmark." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Programs</p>
+            <h1>Build Back Better online coaching</h1>
+            <p class="shop-price"><span class="shop-price-amount">$100 a month</span> <span class="shop-price-note">sample price</span></p>
+            <p>Build Back Better is Aaron Hunter’s monthly online coaching program. This is a sample listing for the draft shop. The live program, what it includes, and the price come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="bbb" action="cart.html" method="get">
+              
+              <div class="add-row">
+                <label for="qty-bbb">Quantity</label>
+                <input class="qty-input" id="qty-bbb" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="meal-4" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/meal-4.svg" alt="Sample cover graphic for a 4-week meal plan pack." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Nutrition</p>
+            <h1>4-week meal plan pack</h1>
+            <p class="shop-price"><span class="shop-price-amount">$79</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample four-week meal plan pack for this draft shop. A la carte nutrition pricing is confirmed in the consult. The live product and price come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="meal-4" action="cart.html" method="get">
+              
+              <div class="add-row">
+                <label for="qty-meal-4">Quantity</label>
+                <input class="qty-input" id="qty-meal-4" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="meal-8" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/meal-8.svg" alt="Sample cover graphic for an 8-week meal plan pack." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Nutrition</p>
+            <h1>8-week meal plan pack</h1>
+            <p class="shop-price"><span class="shop-price-amount">$149</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample eight-week meal plan pack for this draft shop. A la carte nutrition pricing is confirmed in the consult. The live product and price come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="meal-8" action="cart.html" method="get">
+              
+              <div class="add-row">
+                <label for="qty-meal-8">Quantity</label>
+                <input class="qty-input" id="qty-meal-8" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="tee" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/tee.svg" alt="Sample graphic of a navy training tee with the Breakthrough wordmark." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Apparel</p>
+            <h1>Breakthrough training tee</h1>
+            <p class="shop-price"><span class="shop-price-amount">$32</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample Breakthrough Fitness and Nutrition wordmark tee for this draft. Final designs, colors, sizes, and inventory come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="tee" action="cart.html" method="get">
+              
+          <fieldset class="option-picker">
+            <legend>Choose a size</legend>
+            <div class="option-row">
+              <label class="option-chip" for="tee-opt-0"><input id="tee-opt-0" type="radio" name="option" value="S"> S</label><label class="option-chip" for="tee-opt-1"><input id="tee-opt-1" type="radio" name="option" value="M"> M</label><label class="option-chip" for="tee-opt-2"><input id="tee-opt-2" type="radio" name="option" value="L"> L</label><label class="option-chip" for="tee-opt-3"><input id="tee-opt-3" type="radio" name="option" value="XL"> XL</label>
+            </div>
+          </fieldset>
+              <div class="add-row">
+                <label for="qty-tee">Quantity</label>
+                <input class="qty-input" id="qty-tee" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="hoodie" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/hoodie.svg" alt="Sample graphic of a navy hoodie with the Breakthrough wordmark." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Apparel</p>
+            <h1>Breakthrough hoodie</h1>
+            <p class="shop-price"><span class="shop-price-amount">$55</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample Breakthrough Fitness and Nutrition wordmark hoodie for this draft. Final designs, colors, sizes, and inventory come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="hoodie" action="cart.html" method="get">
+              
+          <fieldset class="option-picker">
+            <legend>Choose a size</legend>
+            <div class="option-row">
+              <label class="option-chip" for="hoodie-opt-0"><input id="hoodie-opt-0" type="radio" name="option" value="S"> S</label><label class="option-chip" for="hoodie-opt-1"><input id="hoodie-opt-1" type="radio" name="option" value="M"> M</label><label class="option-chip" for="hoodie-opt-2"><input id="hoodie-opt-2" type="radio" name="option" value="L"> L</label><label class="option-chip" for="hoodie-opt-3"><input id="hoodie-opt-3" type="radio" name="option" value="XL"> XL</label>
+            </div>
+          </fieldset>
+              <div class="add-row">
+                <label for="qty-hoodie">Quantity</label>
+                <input class="qty-input" id="qty-hoodie" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="cap" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/cap.svg" alt="Sample graphic of a navy cap with a Breakthrough wordmark." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Apparel</p>
+            <h1>Breakthrough cap</h1>
+            <p class="shop-price"><span class="shop-price-amount">$28</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample Breakthrough Fitness and Nutrition wordmark cap for this draft. Final designs, colors, and inventory come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="cap" action="cart.html" method="get">
+              
+          <fieldset class="option-picker">
+            <legend>Choose a color</legend>
+            <div class="option-row">
+              <label class="option-chip" for="cap-opt-0"><input id="cap-opt-0" type="radio" name="option" value="Navy"> Navy</label><label class="option-chip" for="cap-opt-1"><input id="cap-opt-1" type="radio" name="option" value="Cream"> Cream</label>
+            </div>
+          </fieldset>
+              <div class="add-row">
+                <label for="qty-cap">Quantity</label>
+                <input class="qty-input" id="qty-cap" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="sessions-4" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/sessions-4.svg" alt="Sample graphic for a 4-session in-person training pack." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Sessions</p>
+            <h1>4-session training pack</h1>
+            <p class="shop-price"><span class="shop-price-amount">$200</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample four-session pack for in-person training in Northern Colorado and the Denver metro, at a gym where you have a membership, after we confirm that gym allows outside training. Current rates on the main page list a 4-pack at $200. This shop listing is still a sample, and the live product and price come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="sessions-4" action="cart.html" method="get">
+              
+              <div class="add-row">
+                <label for="qty-sessions-4">Quantity</label>
+                <input class="qty-input" id="qty-sessions-4" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+      <article class="product-detail" data-product="sessions-8" hidden>
+        <div class="product-detail-grid">
+          <figure class="product-detail-media">
+            <span class="sample-badge">SAMPLE</span>
+            <img src="images/shop/sessions-8.svg" alt="Sample graphic for an 8-session in-person training pack." width="800" height="1000">
+          </figure>
+          <div class="product-detail-copy">
+            <p class="kicker">Sessions</p>
+            <h1>8-session training pack</h1>
+            <p class="shop-price"><span class="shop-price-amount">$400</span> <span class="shop-price-note">sample price</span></p>
+            <p>A sample eight-session pack for in-person training in Northern Colorado and the Denver metro, at a gym where you have a membership, after we confirm that gym allows outside training. The live product and price come from Aaron at launch.</p>
+            <form class="add-form" data-add-form="sessions-8" action="cart.html" method="get">
+              
+              <div class="add-row">
+                <label for="qty-sessions-8">Quantity</label>
+                <input class="qty-input" id="qty-sessions-8" name="qty" type="number" min="1" max="20" value="1">
+              </div>
+              <button class="btn btn-primary" type="submit">Add to cart</button>
+              <p class="form-success" data-add-status role="status"></p>
+            </form>
+            <p class="fine-print">This is a sample cart stored only in your browser. Payments are not live.</p>
+            <p><a href="shop.html">Back to shop</a></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Breakthrough Fitness and Nutrition</strong> · Aaron Hunter, Owner · Draft demo v3</p>
+      <p><a href="shop.html">Shop</a> · <a href="cart.html">Cart</a> · <a href="tel:+19704050634">(970) 405-0634</a> · <a href="mailto:haaron769@gmail.com">haaron769@gmail.com</a> · <a href="https://www.instagram.com/haaron769/">Instagram: haaron769</a></p>
+      <p>Online coaching anywhere. In-person training in Northern Colorado and the Denver metro.</p>
+      <p>This preview was prepared by <a href="https://infinitydigitaldev.com/">Infinity Digital Development</a>. This is a private draft preview, not the live Breakthrough Fitness website. On this draft, consult requests from the form go to Scott Smith at scttsmith53@gmail.com, not to Aaron. The shop is a local sample only. Payments are not live.</p>
+    </div>
+  </footer>
+
+  <script src="shop.js"></script>
+</body>
+</html>
