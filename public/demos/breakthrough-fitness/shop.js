@@ -1,136 +1,123 @@
-/* Breakthrough Fitness demo v3 — local sample shop and cart */
+/* Breakthrough Fitness demo v4 — localStorage cart wired into the Stitch pages */
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "bfn-demo-v3-cart";
+  var STORAGE_KEY = "bfn-demo-v4-cart";
 
   var PRODUCTS = [
-  {
-    "id": "bbb",
-    "name": "Build Back Better online coaching",
-    "category": "programs",
-    "category_label": "Programs",
-    "price": 100,
-    "unit": "a month",
-    "image": "images/shop/bbb.svg",
-    "alt": "Sample program cover graphic for Build Back Better online coaching, with the Breakthrough wordmark.",
-    "options_label": "",
-    "options": [],
-    "short": "Aaron\u2019s monthly online coaching program, listed here as a sample product.",
-    "long": "Build Back Better is Aaron Hunter\u2019s monthly online coaching program. This is a sample listing for the draft shop. The live program, what it includes, and the price come from Aaron at launch. Sample price: $100 a month."
-  },
-  {
-    "id": "meal-4",
-    "name": "4-week meal plan pack",
-    "category": "nutrition",
-    "category_label": "Nutrition",
-    "price": 79,
-    "unit": "",
-    "image": "images/shop/meal-4.svg",
-    "alt": "Sample cover graphic for a 4-week meal plan pack.",
-    "options_label": "",
-    "options": [],
-    "short": "A sample four-week meal plan pack. The live product and price come from Aaron at launch.",
-    "long": "A sample four-week meal plan pack for this draft shop. A la carte nutrition pricing is confirmed in the consult. The live product and price come from Aaron at launch."
-  },
-  {
-    "id": "meal-8",
-    "name": "8-week meal plan pack",
-    "category": "nutrition",
-    "category_label": "Nutrition",
-    "price": 149,
-    "unit": "",
-    "image": "images/shop/meal-8.svg",
-    "alt": "Sample cover graphic for an 8-week meal plan pack.",
-    "options_label": "",
-    "options": [],
-    "short": "A sample eight-week meal plan pack. The live product and price come from Aaron at launch.",
-    "long": "A sample eight-week meal plan pack for this draft shop. A la carte nutrition pricing is confirmed in the consult. The live product and price come from Aaron at launch."
-  },
-  {
-    "id": "tee",
-    "name": "Breakthrough training tee",
-    "category": "apparel",
-    "category_label": "Apparel",
-    "price": 32,
-    "unit": "",
-    "image": "images/shop/tee.svg",
-    "alt": "Sample graphic of a navy training tee with the Breakthrough wordmark.",
-    "options_label": "Size",
-    "options": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "short": "A sample wordmark tee. Final designs and inventory come from Aaron at launch.",
-    "long": "A sample Breakthrough Fitness and Nutrition wordmark tee for this draft. Final designs, colors, sizes, and inventory come from Aaron at launch."
-  },
-  {
-    "id": "hoodie",
-    "name": "Breakthrough hoodie",
-    "category": "apparel",
-    "category_label": "Apparel",
-    "price": 55,
-    "unit": "",
-    "image": "images/shop/hoodie.svg",
-    "alt": "Sample graphic of a navy hoodie with the Breakthrough wordmark.",
-    "options_label": "Size",
-    "options": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "short": "A sample wordmark hoodie. Final designs and inventory come from Aaron at launch.",
-    "long": "A sample Breakthrough Fitness and Nutrition wordmark hoodie for this draft. Final designs, colors, sizes, and inventory come from Aaron at launch."
-  },
-  {
-    "id": "cap",
-    "name": "Breakthrough cap",
-    "category": "apparel",
-    "category_label": "Apparel",
-    "price": 28,
-    "unit": "",
-    "image": "images/shop/cap.svg",
-    "alt": "Sample graphic of a navy cap with a Breakthrough wordmark.",
-    "options_label": "Color",
-    "options": [
-      "Navy",
-      "Cream"
-    ],
-    "short": "A sample wordmark cap. Final designs and inventory come from Aaron at launch.",
-    "long": "A sample Breakthrough Fitness and Nutrition wordmark cap for this draft. Final designs, colors, and inventory come from Aaron at launch."
-  },
-  {
-    "id": "sessions-4",
-    "name": "4-session training pack",
-    "category": "sessions",
-    "category_label": "Sessions",
-    "price": 200,
-    "unit": "",
-    "image": "images/shop/sessions-4.svg",
-    "alt": "Sample graphic for a 4-session in-person training pack.",
-    "options_label": "",
-    "options": [],
-    "short": "A sample four-session pack for in-person training in Northern Colorado and the Denver metro.",
-    "long": "A sample four-session pack for in-person training in Northern Colorado and the Denver metro, at a gym where you have a membership, after we confirm that gym allows outside training. Current rates on the main page list a 4-pack at $200. This shop listing is still a sample, and the live product and price come from Aaron at launch."
-  },
-  {
-    "id": "sessions-8",
-    "name": "8-session training pack",
-    "category": "sessions",
-    "category_label": "Sessions",
-    "price": 400,
-    "unit": "",
-    "image": "images/shop/sessions-8.svg",
-    "alt": "Sample graphic for an 8-session in-person training pack.",
-    "options_label": "",
-    "options": [],
-    "short": "A sample eight-session pack for in-person training in Northern Colorado and the Denver metro.",
-    "long": "A sample eight-session pack for in-person training in Northern Colorado and the Denver metro, at a gym where you have a membership, after we confirm that gym allows outside training. The live product and price come from Aaron at launch."
+    {
+      id: "bbb-guide",
+      name: "Build Back Better: 12-Week Foundation Training Guide",
+      addNames: ["Build Back Better: 12-Week Guide", "Build Back Better: 12-Week Foundation Training Guide"],
+      category: "digital",
+      categoryLabel: "Digital Program",
+      badge: "PDF+Video",
+      priceNote: "One-time payment",
+      price: 49,
+      image: "images/stitch/stitch-08.jpg",
+      alt: "Digital tablet mockup displaying athletic training protocol and workout charts",
+      short: "Periodized strength foundations, progressive load mechanics, video demonstration index, and recovery protocols."
+    },
+    {
+      id: "heavyweight-tee",
+      name: "Breakthrough Heavyweight Athletic Tee",
+      addNames: ["Heavyweight Athletic Tee", "Breakthrough Heavyweight Athletic Tee"],
+      category: "apparel",
+      categoryLabel: "Apparel & Gear",
+      badge: "Unisex S-3XL",
+      priceNote: "One-time payment",
+      price: 34,
+      image: "images/stitch/stitch-09.jpg",
+      alt: "Premium athletic heavyweight obsidian black t-shirt folded on a dark surface",
+      short: "Obsidian Black, tri-blend durable cotton, unisex athletic cut featuring the custom Breakthrough chest crest."
+    },
+    {
+      id: "snapback",
+      name: "Breakthrough Performance Snapback",
+      addNames: ["Performance Snapback Hat", "Breakthrough Performance Snapback"],
+      category: "apparel",
+      categoryLabel: "Apparel & Gear",
+      badge: "One Size",
+      priceNote: "One-time payment",
+      price: 28,
+      image: "images/stitch/stitch-10.jpg",
+      alt: "Athletic performance snapback hat with embroidered orange emblem",
+      short: "Heather gray and matte black panels with a 3D high-density embroidered crest and a moisture-wicking internal headband."
+    },
+    {
+      id: "macro-blueprint",
+      name: "Custom Macronutrient & Meal Blueprint",
+      addNames: ["Custom Macronutrient Blueprint", "Custom Macronutrient & Meal Blueprint"],
+      category: "digital",
+      categoryLabel: "Digital Plans & Nutrition",
+      badge: "Coach Reviewed",
+      priceNote: "One-time payment",
+      price: 75,
+      image: "images/stitch/stitch-11.jpg",
+      alt: "Nutrition dashboard on a laptop with meal prep ingredients",
+      short: "Intake assessment reviewed by Aaron, with custom macro targets and a meal blueprint."
+    },
+    {
+      id: "lifting-straps",
+      name: "Lifting Straps & Wrist Wraps Set",
+      addNames: ["Lifting Straps & Wrist Wraps", "Lifting Straps & Wrist Wraps Set", "Lifting Straps", "Heavyweight Lifting Straps"],
+      category: "apparel",
+      categoryLabel: "Apparel & Gear",
+      badge: "Bundle Pair",
+      priceNote: "One-time payment",
+      price: 22,
+      image: "images/stitch/stitch-12.jpg",
+      alt: "Heavy-duty black cotton gym wrist wraps and lifting straps",
+      short: "Neoprene padding and heavy traction webbing for pulling work."
+    },
+    {
+      id: "front-range-hoodie",
+      name: "Colorado Front Range Hoodie",
+      addNames: ["Front Range Hoodie", "Colorado Front Range Hoodie"],
+      category: "apparel",
+      categoryLabel: "Apparel & Gear",
+      badge: "Unisex S-XXL",
+      priceNote: "One-time payment",
+      price: 58,
+      image: "images/stitch/stitch-13.jpg",
+      alt: "Athletic fleece hoodie in deep charcoal with burnt orange hood trim",
+      short: "High-neck crossover hood and a double-stitched kangaroo pocket."
+    },
+    {
+      id: "whey-isolate",
+      name: "Grass-Fed Whey Protein Isolate",
+      addNames: ["Grass-Fed Whey Isolate", "Grass-Fed Whey Protein Isolate"],
+      category: "supplements",
+      categoryLabel: "Supplements & Nutrition",
+      badge: "Isolate",
+      priceNote: "One-time payment",
+      price: 54,
+      image: "images/stitch/stitch-14.jpg",
+      alt: "Matte black grass-fed whey protein isolate tub",
+      short: "Grass-fed whey isolate. Final formula and inventory come at launch."
+    },
+    {
+      id: "voucher-4pack",
+      name: "4-Pack In-Person Training Voucher",
+      addNames: ["4-Pack In-Person Voucher", "4-Pack In-Person Training Voucher"],
+      category: "coaching",
+      categoryLabel: "Coaching Add-ons",
+      badge: "90-day",
+      priceNote: "One-time payment",
+      price: 200,
+      image: "images/stitch/stitch-15.jpg",
+      alt: "Coach cueing an athlete on deadlift form in a private gym",
+      short: "Four in-person sessions. Valid for 90 days from purchase at launch."
+    }
+  ];
+
+  function normName(s) {
+    return String(s || "")
+      .replace(/&amp;/g, "&")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toLowerCase();
   }
-];
 
   function byId(id) {
     for (var i = 0; i < PRODUCTS.length; i++) {
@@ -139,24 +126,20 @@
     return null;
   }
 
-  function formatPrice(product) {
-    var text = "$" + product.price;
-    if (product.unit) text += " " + product.unit;
-    return text;
+  function byName(name) {
+    var n = normName(name);
+    for (var i = 0; i < PRODUCTS.length; i++) {
+      var p = PRODUCTS[i];
+      if (normName(p.name) === n) return p;
+      for (var j = 0; j < p.addNames.length; j++) {
+        if (normName(p.addNames[j]) === n) return p;
+      }
+    }
+    return null;
   }
 
-  function formatLineTotal(product, qty) {
-    var text = "$" + (product.price * qty);
-    if (product.unit) text += "/month";
-    return text;
-  }
-
-  function cartHasMonthly(items) {
-    items = items || readCart();
-    return items.some(function (line) {
-      var p = byId(line.id);
-      return p && p.unit;
-    });
+  function formatMoney(n) {
+    return "$" + Number(n).toFixed(2);
   }
 
   function readCart() {
@@ -192,12 +175,13 @@
     var nodes = document.querySelectorAll("[data-cart-count]");
     nodes.forEach(function (el) {
       el.textContent = String(count);
-      el.hidden = false;
-    });
-    var links = document.querySelectorAll("a.nav-cart");
-    links.forEach(function (link) {
-      var label = count === 1 ? "Cart, 1 item" : "Cart, " + count + " items";
-      link.setAttribute("aria-label", label);
+      if (count <= 0) {
+        el.setAttribute("hidden", "hidden");
+        el.style.display = "none";
+      } else {
+        el.removeAttribute("hidden");
+        el.style.display = "";
+      }
     });
   }
 
@@ -205,7 +189,6 @@
     var product = byId(id);
     if (!product) return false;
     qty = Math.max(1, parseInt(qty, 10) || 1);
-    if (product.options && product.options.length && !option) return false;
     var items = readCart();
     var found = null;
     for (var i = 0; i < items.length; i++) {
@@ -220,6 +203,12 @@
     return true;
   }
 
+  function addToCartByName(name, qty) {
+    var product = byName(name);
+    if (!product) return false;
+    return addToCart(product.id, "", qty || 1);
+  }
+
   function setQty(id, option, qty) {
     qty = parseInt(qty, 10) || 0;
     var items = readCart().filter(function (line) {
@@ -232,174 +221,166 @@
     writeCart(items);
   }
 
-  function initNav() {
-    var button = document.querySelector(".nav-toggle");
-    var nav = document.getElementById("site-nav");
-    var header = document.getElementById("site-header");
-    if (button && nav) {
-      button.addEventListener("click", function () {
-        var open = nav.classList.toggle("is-open");
-        button.setAttribute("aria-expanded", open ? "true" : "false");
-      });
-      nav.addEventListener("click", function (event) {
-        if (event.target.closest("a")) {
-          nav.classList.remove("is-open");
-          button.setAttribute("aria-expanded", "false");
-        }
-      });
-    }
-    if (header) {
-      var onScroll = function () {
-        header.classList.toggle("is-scrolled", window.scrollY > 8);
-      };
-      onScroll();
-      window.addEventListener("scroll", onScroll, { passive: true });
-    }
-  }
-
-  function initFilters() {
-    var grid = document.getElementById("product-grid");
-    var chips = document.getElementById("filter-chips");
-    if (!grid || !chips) return;
-    chips.addEventListener("click", function (event) {
-      var btn = event.target.closest("[data-filter]");
-      if (!btn) return;
-      var filter = btn.getAttribute("data-filter");
-      chips.querySelectorAll("[data-filter]").forEach(function (el) {
-        var on = el === btn;
-        el.classList.toggle("is-active", on);
-        el.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-      grid.querySelectorAll("[data-category]").forEach(function (card) {
-        var show = filter === "all" || card.getAttribute("data-category") === filter;
-        card.hidden = !show;
-      });
-    });
-  }
-
-  function initProductPage() {
-    var root = document.getElementById("product-page");
-    if (!root) return;
-    var params = new URLSearchParams(window.location.search);
-    var id = params.get("id") || "";
-    var articles = root.querySelectorAll("[data-product]");
-    var found = false;
-    articles.forEach(function (article) {
-      var match = article.getAttribute("data-product") === id;
-      article.hidden = !match;
-      if (match) found = true;
-    });
-    var missing = document.getElementById("product-missing");
-    if (missing) missing.hidden = found;
-    if (found) {
-      var product = byId(id);
-      if (product) document.title = product.name + " | Sample shop | Draft demo v3";
-    }
-    root.addEventListener("submit", function (event) {
-      var form = event.target.closest("[data-add-form]");
-      if (!form) return;
-      event.preventDefault();
-      var pid = form.getAttribute("data-add-form");
-      var product = byId(pid);
-      var qty = (form.elements.qty && form.elements.qty.value) || "1";
-      var option = "";
-      if (product && product.options && product.options.length) {
-        option = (form.elements.option && form.elements.option.value) || "";
-        if (!option) {
-          var err = form.querySelector("[data-add-status]");
-          if (err) {
-            err.textContent = "Choose a " + (product.options_label || "option").toLowerCase() + " first.";
-            err.classList.add("is-visible");
-          }
-          return;
-        }
-      }
-      var ok = addToCart(pid, option, qty);
-      var status = form.querySelector("[data-add-status]");
-      if (status) {
-        status.textContent = ok
-          ? "Added to your sample cart. Payments are not live in this demo."
-          : "Could not add this item. Please try again.";
-        status.classList.add("is-visible");
-      }
-    });
-  }
-
   function lineLabel(line) {
     var product = byId(line.id);
     if (!product) return "Unknown item";
     return product.name + (line.option ? " (" + line.option + ")" : "");
   }
 
-  function renderCart() {
-    var root = document.getElementById("cart-page");
-    if (!root) return;
-    var items = readCart();
-    var empty = document.getElementById("cart-empty");
-    var list = document.getElementById("cart-list");
-    var summary = document.getElementById("cart-summary");
-    if (empty) empty.hidden = items.length > 0;
-    if (list) list.hidden = items.length === 0;
-    if (summary) summary.hidden = items.length === 0;
-    if (!list || items.length === 0) return;
-    list.innerHTML = items.map(function (line, index) {
-      var product = byId(line.id);
-      if (!product) return "";
-      var optionAttr = line.option ? encodeURIComponent(line.option) : "";
-      return (
-        '<li class="cart-line" data-id="' + product.id + '" data-option="' + optionAttr + '">' +
-          '<a class="cart-thumb" href="product.html?id=' + product.id + '">' +
-            '<img src="' + product.image + '" alt="">' +
-          "</a>" +
-          '<div class="cart-info">' +
-            '<p class="cart-kicker"><span class="sample-badge">SAMPLE</span> ' + product.category_label + "</p>" +
-            '<p class="cart-name"><a href="product.html?id=' + product.id + '">' + lineLabel(line) + "</a></p>" +
-            '<p class="shop-price-note">Sample price: ' + formatPrice(product) + "</p>" +
-          "</div>" +
-          '<div class="cart-qty">' +
-            '<label class="sr" for="qty-' + index + '">Quantity for ' + lineLabel(line) + "</label>" +
-            '<div class="qty-stepper">' +
-              '<button type="button" class="qty-btn" data-act="dec" aria-label="Decrease quantity">−</button>' +
-              '<input id="qty-' + index + '" class="qty-input" type="number" min="1" max="20" value="' + line.qty + '">' +
-              '<button type="button" class="qty-btn" data-act="inc" aria-label="Increase quantity">+</button>' +
-            "</div>" +
-            '<button type="button" class="link-btn" data-act="remove">Remove</button>' +
-          "</div>" +
-          '<p class="cart-line-total">' + formatLineTotal(product, line.qty) + "</p>" +
-        "</li>"
-      );
-    }).join("");
-    var sub = document.getElementById("cart-subtotal");
-    if (sub) sub.textContent = "$" + cartSubtotal(items);
-    var monthly = document.getElementById("cart-monthly-note");
-    if (monthly) monthly.hidden = !cartHasMonthly(items);
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
   }
 
-  function initCartPage() {
-    var root = document.getElementById("cart-page");
-    if (!root) return;
-    renderCart();
-    root.addEventListener("click", function (event) {
-      var line = event.target.closest(".cart-line");
-      if (!line) return;
-      var id = line.getAttribute("data-id");
-      var option = decodeURIComponent(line.getAttribute("data-option") || "");
-      var act = event.target.getAttribute("data-act");
-      var input = line.querySelector(".qty-input");
-      var qty = parseInt(input && input.value, 10) || 1;
-      if (act === "inc") setQty(id, option, qty + 1);
-      else if (act === "dec") setQty(id, option, qty - 1);
-      else if (act === "remove") setQty(id, option, 0);
-      else return;
-      renderCart();
-    });
-    root.addEventListener("change", function (event) {
-      var input = event.target.closest(".qty-input");
-      if (!input) return;
-      var line = input.closest(".cart-line");
-      if (!line) return;
-      setQty(line.getAttribute("data-id"), decodeURIComponent(line.getAttribute("data-option") || ""), input.value);
-      renderCart();
+  function renderStitchCart() {
+    var list = document.getElementById("cart-items");
+    if (!list) return;
+    var items = readCart();
+    var empty = document.getElementById("cart-empty");
+    if (empty) {
+      if (items.length === 0) empty.classList.remove("hidden");
+      else empty.classList.add("hidden");
+    }
+    if (items.length === 0) {
+      list.innerHTML = "";
+    } else {
+      list.innerHTML = items.map(function (line, index) {
+        var product = byId(line.id);
+        if (!product) return "";
+        var itemId = "cart-item-" + index;
+        var qtyId = "qty-" + index;
+        return (
+          '<div class="bg-surface-container p-6 rounded-xl relative shadow-md transition-all hover:bg-surface-container-high group" id="' + itemId + '" data-id="' + product.id + '">' +
+            '<div class="flex flex-col sm:flex-row gap-5 items-start">' +
+              '<div class="w-24 h-24 sm:w-28 sm:h-28 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-lowest">' +
+                '<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="' + escapeHtml(product.alt) + '" src="' + product.image + '">' +
+                (product.badge ? '<span class="absolute bottom-1 right-1 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-[10px] font-label-sm uppercase tracking-wider text-primary">' + escapeHtml(product.badge) + "</span>" : "") +
+              "</div>" +
+              '<div class="flex-1 min-w-0 flex flex-col justify-between h-full">' +
+                '<div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-2">' +
+                  "<div>" +
+                    '<div class="flex flex-wrap items-center gap-2 mb-1.5">' +
+                      '<span class="font-label-sm text-label-sm uppercase tracking-wider px-2 py-0.5 rounded-full bg-primary-container/20 text-primary font-bold">' + escapeHtml(product.categoryLabel) + "</span>" +
+                    "</div>" +
+                    '<h3 class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface group-hover:text-primary transition-colors">' + escapeHtml(product.name) + "</h3>" +
+                    '<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">' + escapeHtml(product.short) + "</p>" +
+                  "</div>" +
+                  '<div class="text-right sm:shrink-0">' +
+                    '<span class="font-headline-sm text-headline-sm text-on-surface">' + formatMoney(product.price * line.qty) + "</span>" +
+                    '<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">' + escapeHtml(product.priceNote) + "</p>" +
+                  "</div>" +
+                "</div>" +
+                '<div class="flex items-center justify-between mt-5 pt-4 bg-surface-container-lowest/30 px-3 py-2 rounded-lg">' +
+                  '<div class="flex items-center gap-3">' +
+                    '<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Qty</span>' +
+                    '<div class="flex items-center bg-surface-container-lowest rounded-lg p-1">' +
+                      '<button type="button" class="w-7 h-7 flex items-center justify-center rounded bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors active:scale-95" onclick="changeQty(\'' + qtyId + "', -1, " + product.price + ')">' +
+                        '<span class="material-symbols-outlined text-[16px]">remove</span>' +
+                      "</button>" +
+                      '<span class="w-9 text-center font-label-md text-label-md text-on-surface" id="' + qtyId + '">' + line.qty + "</span>" +
+                      '<button type="button" class="w-7 h-7 flex items-center justify-center rounded bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors active:scale-95" onclick="changeQty(\'' + qtyId + "', 1, " + product.price + ')">' +
+                        '<span class="material-symbols-outlined text-[16px]">add</span>' +
+                      "</button>" +
+                    "</div>" +
+                  "</div>" +
+                  '<div class="flex items-center gap-4">' +
+                    '<button type="button" class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5" onclick="removeItem(\'' + itemId + "')\">" +
+                      '<span class="material-symbols-outlined text-[18px]">delete</span>' +
+                      '<span class="hidden sm:inline">Remove</span>' +
+                    "</button>" +
+                  "</div>" +
+                "</div>" +
+              "</div>" +
+            "</div>" +
+          "</div>"
+        );
+      }).join("");
+    }
+
+    var nextSub = cartSubtotal(items);
+    window.subtotal = nextSub;
+    try { subtotal = nextSub; } catch (e) {}
+    if (typeof window.recalculateTotals === "function") {
+      window.recalculateTotals();
+    }
+    var summaryCount = document.getElementById("cart-summary-count");
+    if (summaryCount) {
+      var n = cartCount(items);
+      summaryCount.textContent = n === 1 ? "1 Item" : n + " Items";
+    }
+  }
+
+  function bindCartGlobals() {
+    window.changeQty = function (elementId, delta, unitPrice) {
+      var qtyElem = document.getElementById(elementId);
+      if (!qtyElem) return;
+      var item = qtyElem.closest("[data-id]");
+      if (!item) return;
+      var currentVal = parseInt(qtyElem.textContent, 10) || 1;
+      var newVal = currentVal + delta;
+      if (newVal < 1) newVal = 1;
+      setQty(item.getAttribute("data-id"), "", newVal);
+      renderStitchCart();
+    };
+
+    window.removeItem = function (itemId) {
+      var itemNode = document.getElementById(itemId);
+      if (!itemNode) return;
+      var id = itemNode.getAttribute("data-id");
+      setQty(id, "", 0);
+      renderStitchCart();
+    };
+
+    var prevUpsell = window.addUpsell;
+    window.addUpsell = function (title, price, btn) {
+      var ok = addToCartByName(title, 1);
+      if (ok && btn) {
+        btn.textContent = "Added!";
+        btn.disabled = true;
+        btn.classList.add("bg-primary-container", "text-on-primary-container");
+      }
+      renderStitchCart();
+      if (!ok && typeof prevUpsell === "function") prevUpsell(title, price, btn);
+    };
+
+    window.handleCheckoutModal = function () {
+      window.location.href = "checkout.html";
+    };
+  }
+
+  function initConsultForm() {
+    var form = document.getElementById("consult-form");
+    if (!form) return;
+    form.removeAttribute("onsubmit");
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var nameEl = document.getElementById("name");
+      var contactEl = document.getElementById("contact");
+      var goalEl = document.getElementById("goal");
+      var name = nameEl ? nameEl.value.trim() : "";
+      var contact = contactEl ? contactEl.value.trim() : "";
+      var goal = goalEl ? goalEl.value.trim() : "";
+      if (!name || !contact) {
+        var missing = document.getElementById("consult-success");
+        if (missing) {
+          missing.hidden = false;
+          missing.textContent = "Please add your name and an email or phone number so Scott can reach you.";
+        }
+        return;
+      }
+      var body = "Name: " + name + "\nEmail or phone: " + contact + "\nGoal: " + goal;
+      var href = "mailto:scttsmith53@gmail.com?subject=" +
+        encodeURIComponent("Breakthrough Fitness consult request") +
+        "&body=" + encodeURIComponent(body);
+      window.location.href = href;
+      var success = document.getElementById("consult-success");
+      if (success) {
+        success.hidden = false;
+        success.textContent = "Your email app should open a message to Scott at Infinity Digital Development (scttsmith53@gmail.com). If it does not, use the email link under the form.";
+      }
     });
   }
 
@@ -409,20 +390,33 @@
     var items = readCart();
     var empty = document.getElementById("checkout-empty");
     var form = document.getElementById("checkout-form");
-    if (empty) empty.hidden = items.length > 0;
-    if (form) form.hidden = items.length === 0;
+    if (empty) {
+      if (items.length > 0) empty.classList.add("hidden");
+      else empty.classList.remove("hidden");
+    }
+    if (form) {
+      if (items.length === 0) form.classList.add("hidden");
+      else form.classList.remove("hidden");
+    }
     var list = document.getElementById("checkout-lines");
-    if (list && items.length) {
+    if (list) {
       list.innerHTML = items.map(function (line) {
         var product = byId(line.id);
         if (!product) return "";
-        return "<li><span>" + lineLabel(line) + "</span><span>× " + line.qty + "</span><span>" + formatLineTotal(product, line.qty) + "</span></li>";
+        return (
+          '<li class="flex items-start justify-between gap-4 py-3 border-b border-outline-variant/20">' +
+            '<div class="flex items-start gap-3 min-w-0">' +
+              '<img class="w-14 h-14 rounded-lg object-cover shrink-0" src="' + product.image + '" alt="">' +
+              "<div><p class=\"font-title-md text-title-md text-on-surface\">" + escapeHtml(lineLabel(line)) + "</p>" +
+              '<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Qty ' + line.qty + "</p></div>" +
+            "</div>" +
+            '<span class="font-headline-sm text-headline-sm text-on-surface shrink-0">' + formatMoney(product.price * line.qty) + "</span>" +
+          "</li>"
+        );
       }).join("");
     }
     var sub = document.getElementById("checkout-subtotal");
-    if (sub) sub.textContent = "$" + cartSubtotal(items);
-    var monthly = document.getElementById("checkout-monthly-note");
-    if (monthly) monthly.hidden = !cartHasMonthly(items);
+    if (sub) sub.textContent = formatMoney(cartSubtotal(items));
     if (form) {
       form.addEventListener("submit", function (event) {
         event.preventDefault();
@@ -437,14 +431,55 @@
     if (pay) {
       pay.addEventListener("click", function (event) {
         event.preventDefault();
+        var note = document.getElementById("checkout-blocked");
+        if (note) {
+          note.textContent = "Sample checkout, payments not live in this demo. The Pay button does not take payment. Checkout will run on Stripe in Aaron’s name (or HighLevel payments) at launch.";
+          note.focus();
+        }
       });
     }
   }
 
-  initNav();
+
+  function initMobileNav() {
+    var btn = document.getElementById("nav-toggle");
+    var panel = document.getElementById("mobile-nav");
+    if (!btn || !panel) return;
+    var icon = btn.querySelector(".material-symbols-outlined");
+    btn.addEventListener("click", function () {
+      var open = panel.classList.contains("hidden");
+      if (open) panel.classList.remove("hidden");
+      else panel.classList.add("hidden");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (icon) icon.textContent = open ? "close" : "menu";
+    });
+    panel.addEventListener("click", function (event) {
+      if (event.target.closest("a")) {
+        panel.classList.add("hidden");
+        btn.setAttribute("aria-expanded", "false");
+        if (icon) icon.textContent = "menu";
+      }
+    });
+  }
+
+  window.BFN = {
+    PRODUCTS: PRODUCTS,
+    byId: byId,
+    byName: byName,
+    addToCart: addToCart,
+    addToCartByName: addToCartByName,
+    setQty: setQty,
+    readCart: readCart,
+    cartCount: cartCount,
+    cartSubtotal: cartSubtotal,
+    updateCartCount: updateCartCount,
+    renderStitchCart: renderStitchCart
+  };
+
+  bindCartGlobals();
   updateCartCount();
-  initFilters();
-  initProductPage();
-  initCartPage();
+  initConsultForm();
+  renderStitchCart();
   initCheckout();
+  initMobileNav();
 })();
