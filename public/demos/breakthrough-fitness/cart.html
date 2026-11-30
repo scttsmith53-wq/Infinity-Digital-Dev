@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | Sample shop | Draft demo v3</title>
+  <meta name="description" content="Sample cart for the Breakthrough Fitness and Nutrition draft shop. Payments are not live.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#05070C">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cart | Sample shop | Draft demo v3">
+  <meta property="og:description" content="Sample cart for the Breakthrough Fitness and Nutrition draft shop. Payments are not live.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="draft-banner" role="status">
+    <strong>Draft demo v3</strong> for review. Booking, payments, and the client app are labeled as coming at launch. This is not the live site.
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="brand">Breakthrough</span>
+        <span class="sub">Fitness and Nutrition</span>
+      </a>
+      <div class="header-tools">
+        <a class="nav-cart" href="cart.html" aria-current="page">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="shop.html">Shop</a>
+        <a href="index.html#offer">Coaching</a>
+        <a href="index.html#for">Who it’s for</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#app">Planned tools</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary btn-nav" href="index.html#consult">Book a free consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section shop-page" id="cart-page">
+      <p class="kicker">Cart</p>
+      <h1>Your sample cart</h1>
+      <p class="intro">This cart is saved in your browser only. Payments are not live in this demo. At launch, checkout will run on Stripe in Aaron’s name (or HighLevel payments).</p>
+      <div id="cart-empty">
+        <p>Your sample cart is empty.</p>
+        <p><a class="btn btn-primary" href="shop.html">Browse the sample shop</a></p>
+      </div>
+      <ul class="cart-list" id="cart-list" hidden></ul>
+      <div class="cart-summary" id="cart-summary" hidden>
+        <p class="subtotal">Subtotal <span id="cart-subtotal">$0</span> <span class="shop-price-note">sample prices</span></p>
+        <p class="fine-print" id="cart-monthly-note" hidden>Build Back Better is a monthly sample price. Other items are one-time sample prices.</p>
+        <p class="fine-print">Taxes and shipping are not calculated in this demo.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="checkout.html">Continue to sample checkout</a>
+          <a class="btn btn-ghost" href="shop.html">Continue shopping</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Breakthrough Fitness and Nutrition</strong> · Aaron Hunter, Owner · Draft demo v3</p>
+      <p><a href="shop.html">Shop</a> · <a href="cart.html">Cart</a> · <a href="tel:+19704050634">(970) 405-0634</a> · <a href="mailto:haaron769@gmail.com">haaron769@gmail.com</a> · <a href="https://www.instagram.com/haaron769/">Instagram: haaron769</a></p>
+      <p>Online coaching anywhere. In-person training in Northern Colorado and the Denver metro.</p>
+      <p>This preview was prepared by <a href="https://infinitydigitaldev.com/">Infinity Digital Development</a>. This is a private draft preview, not the live Breakthrough Fitness website. On this draft, consult requests from the form go to Scott Smith at scttsmith53@gmail.com, not to Aaron. The shop is a local sample only. Payments are not live.</p>
+    </div>
+  </footer>
+
+  <script src="shop.js"></script>
+</body>
+</html>

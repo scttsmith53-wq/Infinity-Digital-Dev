@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Sample shop | Draft demo v3</title>
+  <meta name="description" content="Sample checkout layout for the Breakthrough Fitness and Nutrition draft shop. Payments are not live, and no card details are collected.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#05070C">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Checkout | Sample shop | Draft demo v3">
+  <meta property="og:description" content="Sample checkout layout for the Breakthrough Fitness and Nutrition draft shop. Payments are not live, and no card details are collected.">
+  <meta property="og:image" content="images/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="draft-banner" role="status">
+    <strong>Draft demo v3</strong> for review. Booking, payments, and the client app are labeled as coming at launch. This is not the live site.
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="brand">Breakthrough</span>
+        <span class="sub">Fitness and Nutrition</span>
+      </a>
+      <div class="header-tools">
+        <a class="nav-cart" href="cart.html" aria-current="page">Cart <span class="cart-count" data-cart-count>0</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr">Menu</span>
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="shop.html">Shop</a>
+        <a href="index.html#offer">Coaching</a>
+        <a href="index.html#for">Who it’s for</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#app">Planned tools</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="btn btn-primary btn-nav" href="index.html#consult">Book a free consult</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section shop-page" id="checkout-page">
+      <p class="kicker">Checkout</p>
+      <h1>Sample checkout</h1>
+      <p class="checkout-alert" id="checkout-blocked" tabindex="-1">Sample checkout, payments not live in this demo. Do not enter card details. This page does not process payment.</p>
+      <div id="checkout-empty" hidden>
+        <p>Your sample cart is empty, so there is nothing to check out.</p>
+        <p><a class="btn btn-primary" href="shop.html">Browse the sample shop</a></p>
+      </div>
+      <form id="checkout-form" class="checkout-grid" action="#" method="post" novalidate>
+        <div class="checkout-fields">
+          <h2>Contact and shipping</h2>
+          <p>These fields are for layout only. Nothing is sent, and no order is placed.</p>
+          <p>
+            <label for="co-name">Name</label>
+            <input id="co-name" name="name" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+          </p>
+          <p>
+            <label for="co-email">Email</label>
+            <input id="co-email" name="email" type="email" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+          </p>
+          <p>
+            <label for="co-address">Shipping address</label>
+            <input id="co-address" name="address" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+          </p>
+          <div class="field-row">
+            <p>
+              <label for="co-city">City</label>
+              <input id="co-city" name="city" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+            </p>
+            <p>
+              <label for="co-state">State</label>
+              <input id="co-state" name="state" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+            </p>
+            <p>
+              <label for="co-zip">ZIP</label>
+              <input id="co-zip" name="zip" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
+            </p>
+          </div>
+          <div class="payment-block" aria-disabled="true">
+            <h2>Payment</h2>
+            <p>Card payment is not available in this demo. No card fields are shown on purpose.</p>
+            <p class="fine-print">Stripe checkout at launch, in Aaron’s name (or HighLevel payments). Products and prices will come from Aaron.</p>
+          </div>
+        </div>
+        <aside class="checkout-summary">
+          <h2>Sample order</h2>
+          <ul class="checkout-lines" id="checkout-lines"></ul>
+          <p class="subtotal">Subtotal <span id="checkout-subtotal">$0</span> <span class="shop-price-note">sample prices</span></p>
+          <p class="fine-print" id="checkout-monthly-note" hidden>Build Back Better is a monthly sample price. Other items are one-time sample prices.</p>
+          <p class="fine-print">Taxes and shipping are not calculated in this demo.</p>
+          <button class="btn btn-primary" id="pay-button" type="button" disabled>Pay</button>
+          <p class="fine-print">The Pay button is disabled. It does not take payment.</p>
+          <p><a href="cart.html">Return to cart</a></p>
+        </aside>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Breakthrough Fitness and Nutrition</strong> · Aaron Hunter, Owner · Draft demo v3</p>
+      <p><a href="shop.html">Shop</a> · <a href="cart.html">Cart</a> · <a href="tel:+19704050634">(970) 405-0634</a> · <a href="mailto:haaron769@gmail.com">haaron769@gmail.com</a> · <a href="https://www.instagram.com/haaron769/">Instagram: haaron769</a></p>
+      <p>Online coaching anywhere. In-person training in Northern Colorado and the Denver metro.</p>
+      <p>This preview was prepared by <a href="https://infinitydigitaldev.com/">Infinity Digital Development</a>. This is a private draft preview, not the live Breakthrough Fitness website. On this draft, consult requests from the form go to Scott Smith at scttsmith53@gmail.com, not to Aaron. The shop is a local sample only. Payments are not live.</p>
+    </div>
+  </footer>
+
+  <script src="shop.js"></script>
+</body>
+</html>
