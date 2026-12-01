@@ -1,123 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Checkout | Sample shop | Draft demo v3</title>
-  <meta name="description" content="Sample checkout layout for the Breakthrough Fitness and Nutrition draft shop. Payments are not live, and no card details are collected.">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#05070C">
-  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-  <link rel="apple-touch-icon" href="images/apple-touch.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Checkout | Sample shop | Draft demo v3">
-  <meta property="og:description" content="Sample checkout layout for the Breakthrough Fitness and Nutrition draft shop. Payments are not live, and no card details are collected.">
-  <meta property="og:image" content="images/og-image.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="draft-banner" role="status">
-    <strong>Draft demo v3</strong> for review. Booking, payments, and the client app are labeled as coming at launch. This is not the live site.
-  </div>
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><meta name="robots" content="noindex, nofollow"/><meta name="theme-color" content="#111318"/><link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"/><link rel="apple-touch-icon" href="images/apple-touch.png"/><title>Checkout | Breakthrough Fitness &amp; Nutrition</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}html{scroll-behavior:smooth;}section[id],#pricing,#consult,#who-its-for,#about,#planned-tools,#faq,#coaching{scroll-margin-top:6rem;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-fixed-variant":"#3f475a","tertiary-fixed":"#dae2fb","surface-container-high":"#282a2f","on-secondary":"#4d2600","tertiary-container":"#8b93a9","outline-variant":"#5b4138","secondary-fixed":"#ffdcc3","error":"#ffb4ab","tertiary":"#bec6de","primary-fixed-dim":"#ffb59d","on-primary":"#5d1900","secondary-container":"#d77917","surface-container-highest":"#33353a","surface-container-low":"#1a1b21","on-secondary-container":"#432100","surface":"#111318","on-tertiary":"#283043","inverse-surface":"#e2e2e9","secondary":"#ffb77d","on-primary-container":"#561600","inverse-primary":"#ab3500","on-secondary-fixed-variant":"#6e3900","on-secondary-fixed":"#2f1500","surface-container-lowest":"#0c0e13","on-error":"#690005","secondary-fixed-dim":"#ffb77d","inverse-on-surface":"#2e3036","on-tertiary-container":"#242c3e","on-error-container":"#ffdad6","on-background":"#e2e2e9","background":"#111318","tertiary-fixed-dim":"#bec6de","primary-fixed":"#ffdbd0","primary-container":"#ff5e1e","surface-tint":"#ffb59d","primary":"#ffb59d","surface-variant":"#33353a","outline":"#aa897f","surface-dim":"#111318","surface-container":"#1e1f25","surface-bright":"#37393f","on-surface":"#e2e2e9","on-tertiary-fixed":"#131b2d","on-primary-fixed-variant":"#832700","on-surface-variant":"#e3beb3","on-primary-fixed":"#390c00","error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-mobile":"1rem","space-lg":"1.5rem","space-xs":"0.25rem","gutter":"1.5rem","space-sm":"0.5rem","space-md":"1rem","margin":"3rem","margin-mobile":"1.25rem","space-xl":"2.5rem"},"fontFamily":{"headline-xl":["Barlow Condensed"],"headline-sm":["Barlow Condensed"],"title-lg":["Plus Jakarta Sans"],"title-md":["Plus Jakarta Sans"],"label-lg":["Space Grotesk"],"body-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Barlow Condensed"],"headline-md":["Barlow Condensed"],"headline-xl-mobile":["Barlow Condensed"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-lg":["Barlow Condensed"],"label-md":["Space Grotesk"],"label-sm":["Space Grotesk"]},"fontSize":{"headline-xl":["4.5rem",{"lineHeight":"4.5rem","letterSpacing":"0.02em","fontWeight":"800"}],"headline-sm":["1.75rem",{"lineHeight":"2rem","letterSpacing":"0.03em","fontWeight":"600"}],"title-lg":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"600"}],"title-md":["1.125rem",{"lineHeight":"1.5rem","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.08em","fontWeight":"700"}],"body-md":["1rem",{"lineHeight":"1.6rem","fontWeight":"400"}],"headline-lg-mobile":["2.25rem",{"lineHeight":"2.5rem","letterSpacing":"0.025em","fontWeight":"700"}],"headline-md":["2.25rem",{"lineHeight":"2.5rem","letterSpacing":"0.03em","fontWeight":"700"}],"headline-xl-mobile":["3rem",{"lineHeight":"3rem","letterSpacing":"0.02em","fontWeight":"800"}],"body-sm":["0.875rem",{"lineHeight":"1.4rem","fontWeight":"400"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"headline-lg":["3.25rem",{"lineHeight":"3.5rem","letterSpacing":"0.025em","fontWeight":"700"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.1em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"0.875rem","letterSpacing":"0.12em","fontWeight":"600"}]}}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface min-h-screen relative selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><a class="flex items-center gap-3 shrink-0" data-path="home" href="index.html"><img alt="" class="h-8 w-auto object-contain hidden" src="images/stitch/logo.png"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">Breakthrough Fitness</span></a><nav class="hidden xl:flex items-center gap-6" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="index.html">Home</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="coaching" href="index.html#pricing">Coaching</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="shop" href="shop.html">Shop</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="who-its-for" href="index.html#who-its-for">Who It's For</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-aaron" href="index.html#about">About Aaron</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="index.html#faq">FAQ</a></nav><div class="flex items-center gap-4 shrink-0"><a class="relative flex items-center justify-center w-11 h-11 rounded-lg bg-surface-container-high hover:bg-surface-container-highest transition-colors" data-path="cart" href="cart.html"><span class="material-symbols-outlined text-on-surface text-[22px]">shopping_bag</span><span class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-[11px] leading-5 text-center font-bold shadow-[0_2px_8px_rgba(255,94,30,0.5)]" data-cart-count>0</span></a><a class="hidden sm:inline-flex items-center justify-center font-label-lg text-label-lg uppercase tracking-wider bg-primary-container text-on-primary-container px-6 py-3 rounded-lg shadow-[0_12px_36px_-6px_rgba(255,94,30,0.28)] hover:bg-secondary-container hover:text-on-secondary-container transition-all active:scale-95" data-path="book-a-free-consult" href="index.html#consult">Book a Free Consult</a><button type="button" class="xl:hidden w-11 h-11 rounded-lg bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><span class="material-symbols-outlined text-on-surface text-[22px]">menu</span></button><div class="hidden xl:flex w-8 h-8 rounded-full bg-primary items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><div class="hidden xl:hidden fixed left-0 right-0 top-20 bottom-0 z-40 bg-surface-container-lowest px-6 py-5 overflow-y-auto" id="mobile-nav">
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="index.html">Home</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="index.html#pricing">Coaching</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="shop.html">Shop</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="index.html#who-its-for">Who It's For</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="index.html#about">About Aaron</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="index.html#faq">FAQ</a>
+<a class="block font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface py-2" href="cart.html">Cart</a>
+<a class="mt-3 inline-flex items-center justify-center font-label-md text-label-md uppercase tracking-wider bg-primary-container text-on-primary-container px-5 py-3 rounded-lg" href="index.html#consult">Book a Free Consult</a>
+</div><main class="pt-20"><!-- DRAFT NOTICE BANNER -->
+<div class="sticky top-20 z-[60] w-full bg-surface-container-low px-6 py-2.5 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<div class="max-w-7xl mx-auto w-full flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="text-on-surface font-semibold">Private draft preview</span>
+<span class="hidden md:inline text-on-surface-variant/80">— Booking, payments, and client tools labeled as coming at launch. This is an early preview.</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-secondary font-label-sm uppercase tracking-wider">Infinity Digital Dev</span>
+</div>
+</div>
+</div>
 
-  <header class="site-header" id="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="index.html">
-        <span class="brand">Breakthrough</span>
-        <span class="sub">Fitness and Nutrition</span>
-      </a>
-      <div class="header-tools">
-        <a class="nav-cart" href="cart.html" aria-current="page">Cart <span class="cart-count" data-cart-count>0</span></a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span class="sr">Menu</span>
-          <span class="nav-toggle-bars" aria-hidden="true"></span>
-        </button>
-      </div>
-      <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a href="shop.html">Shop</a>
-        <a href="index.html#offer">Coaching</a>
-        <a href="index.html#for">Who it’s for</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#app">Planned tools</a>
-        <a href="index.html#faq">FAQ</a>
-        <a class="btn btn-primary btn-nav" href="index.html#consult">Book a free consult</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section shop-page" id="checkout-page">
-      <p class="kicker">Checkout</p>
-      <h1>Sample checkout</h1>
-      <p class="checkout-alert" id="checkout-blocked" tabindex="-1">Sample checkout, payments not live in this demo. Do not enter card details. This page does not process payment.</p>
-      <div id="checkout-empty" hidden>
-        <p>Your sample cart is empty, so there is nothing to check out.</p>
-        <p><a class="btn btn-primary" href="shop.html">Browse the sample shop</a></p>
-      </div>
-      <form id="checkout-form" class="checkout-grid" action="#" method="post" novalidate>
-        <div class="checkout-fields">
-          <h2>Contact and shipping</h2>
-          <p>These fields are for layout only. Nothing is sent, and no order is placed.</p>
-          <p>
-            <label for="co-name">Name</label>
-            <input id="co-name" name="name" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-          </p>
-          <p>
-            <label for="co-email">Email</label>
-            <input id="co-email" name="email" type="email" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-          </p>
-          <p>
-            <label for="co-address">Shipping address</label>
-            <input id="co-address" name="address" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-          </p>
-          <div class="field-row">
-            <p>
-              <label for="co-city">City</label>
-              <input id="co-city" name="city" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-            </p>
-            <p>
-              <label for="co-state">State</label>
-              <input id="co-state" name="state" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-            </p>
-            <p>
-              <label for="co-zip">ZIP</label>
-              <input id="co-zip" name="zip" type="text" autocomplete="off" disabled placeholder="Layout only" aria-disabled="true">
-            </p>
-          </div>
-          <div class="payment-block" aria-disabled="true">
-            <h2>Payment</h2>
-            <p>Card payment is not available in this demo. No card fields are shown on purpose.</p>
-            <p class="fine-print">Stripe checkout at launch, in Aaron’s name (or HighLevel payments). Products and prices will come from Aaron.</p>
-          </div>
-        </div>
-        <aside class="checkout-summary">
-          <h2>Sample order</h2>
-          <ul class="checkout-lines" id="checkout-lines"></ul>
-          <p class="subtotal">Subtotal <span id="checkout-subtotal">$0</span> <span class="shop-price-note">sample prices</span></p>
-          <p class="fine-print" id="checkout-monthly-note" hidden>Build Back Better is a monthly sample price. Other items are one-time sample prices.</p>
-          <p class="fine-print">Taxes and shipping are not calculated in this demo.</p>
-          <button class="btn btn-primary" id="pay-button" type="button" disabled>Pay</button>
-          <p class="fine-print">The Pay button is disabled. It does not take payment.</p>
-          <p><a href="cart.html">Return to cart</a></p>
-        </aside>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p><strong>Breakthrough Fitness and Nutrition</strong> · Aaron Hunter, Owner · Draft demo v3</p>
-      <p><a href="shop.html">Shop</a> · <a href="cart.html">Cart</a> · <a href="tel:+19704050634">(970) 405-0634</a> · <a href="mailto:haaron769@gmail.com">haaron769@gmail.com</a> · <a href="https://www.instagram.com/haaron769/">Instagram: haaron769</a></p>
-      <p>Online coaching anywhere. In-person training in Northern Colorado and the Denver metro.</p>
-      <p>This preview was prepared by <a href="https://infinitydigitaldev.com/">Infinity Digital Development</a>. This is a private draft preview, not the live Breakthrough Fitness website. On this draft, consult requests from the form go to Scott Smith at scttsmith53@gmail.com, not to Aaron. The shop is a local sample only. Payments are not live.</p>
-    </div>
-  </footer>
-
-  <script src="shop.js"></script>
-</body>
-</html>
+<div class="max-w-5xl mx-auto px-6 lg:px-12 py-16" id="checkout-page">
+<div class="mb-10 max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold mb-2 block">Checkout</span>
+<h1 class="font-headline-lg text-headline-lg uppercase text-on-surface mb-3">Sample checkout</h1>
+<p class="font-body-md text-body-md text-on-surface-variant" id="checkout-blocked" tabindex="-1">Sample checkout, payments not live in this demo. Do not enter card details. This page does not process payment.</p>
+</div>
+<div class="bg-surface-container p-6 rounded-xl shadow-md hidden" id="checkout-empty">
+<p class="font-headline-sm text-headline-sm uppercase text-on-surface mb-2">Your cart is empty, so there is nothing to check out.</p>
+<p class="mt-4"><a class="inline-flex items-center justify-center font-label-md text-label-md uppercase tracking-wider bg-primary-container text-on-primary-container px-5 py-2.5 rounded-lg hover:bg-secondary-container transition-all" href="shop.html">Browse the shop</a></p>
+</div>
+<form id="checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start hidden" action="#" method="post" novalidate>
+<div class="lg:col-span-7 bg-surface-container p-6 rounded-xl shadow-md space-y-4">
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface">Contact and shipping</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">These fields are for layout only. Nothing is sent, and no order is placed.</p>
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2" for="co-name">Name</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-4 py-3.5 rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="co-name" name="name" type="text" autocomplete="off" disabled="" placeholder="Layout only" aria-disabled="true"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2" for="co-email">Email</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-4 py-3.5 rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="co-email" name="email" type="email" autocomplete="off" disabled="" placeholder="Layout only" aria-disabled="true"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2" for="co-address">Shipping address</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-4 py-3.5 rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="co-address" name="address" type="text" autocomplete="off" disabled="" placeholder="Layout only" aria-disabled="true"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2" for="co-city">City</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-4 py-3.5 rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="co-city" name="city" type="text" autocomplete="off" disabled="" placeholder="Layout only" aria-disabled="true"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2" for="co-zip">ZIP</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-4 py-3.5 rounded-lg font-body-md text-body-md placeholder:text-on-surface-variant/40" id="co-zip" name="zip" type="text" autocomplete="off" disabled="" placeholder="Layout only" aria-disabled="true"/>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">No card fields are collected on this draft.</p>
+</div>
+<div class="lg:col-span-5 bg-surface-container p-6 rounded-xl shadow-md sticky top-28">
+<h2 class="font-headline-sm text-headline-sm uppercase text-on-surface mb-4">Order preview</h2>
+<ul class="mb-4" id="checkout-lines"></ul>
+<div class="flex items-center justify-between py-3 border-t border-outline-variant/20">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Subtotal</span>
+<span class="font-headline-sm text-headline-sm text-on-surface" id="checkout-subtotal">$0.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Tax, promo codes, and shipping shown on the cart are preview-only. Nothing is charged.</p>
+<button class="w-full inline-flex items-center justify-center gap-2 font-label-lg text-label-lg uppercase tracking-wider bg-surface-container-highest text-on-surface py-3.5 rounded-lg cursor-not-allowed opacity-70" id="pay-button" type="submit" disabled="">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span>Pay (not live)</span>
+</button>
+<p class="mt-4 text-center"><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" href="cart.html">Return to cart</a></p>
+</div>
+</form>
+</div>
+</main><footer class="w-full bg-surface-container-lowest mt-space-xl relative z-10"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"><div><div class="flex items-center gap-3 mb-4"><img alt="" class="h-8 w-auto object-contain hidden" src="images/stitch/logo.png"/><span class="font-headline-sm text-headline-sm uppercase text-on-surface">Breakthrough</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Disciplined strength coaching, athletic nutrition mentorship, and bespoke physical transformation.</p><div class="flex items-center gap-3"><span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Accepting Online Clients</span></div></div><div><h4 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface mb-6">Quick Links</h4><ul class="space-y-3"><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="index.html">Home</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="coaching" href="index.html#pricing">Coaching Programs</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="shop" href="shop.html">Apparel &amp; Gear</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="who-its-for" href="index.html#who-its-for">Who It's For</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="about-aaron" href="index.html#about">About Aaron</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface mb-6">Store &amp; Support</h4><ul class="space-y-3"><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="cart" href="cart.html">Shopping Cart</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="faq" href="index.html#faq">Frequently Asked Questions</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="book-a-free-consult" href="index.html#consult">Schedule Strategy Call</a></li><li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="nutrition-protocols" href="index.html#planned-tools">Nutrition Protocols</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface mb-6">Direct Contact</h4><div class="space-y-4 font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-[20px]">call</span><span class="text-on-surface">(970) 405-0634</span></div><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-[20px]">mail</span><span class="text-on-surface">haaron769@gmail.com</span></div><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-[20px]">tag</span><span class="text-on-surface">Instagram: haaron769</span></div></div></div></div><div class="pt-8 bg-surface-container-lowest"><p class="font-body-sm text-body-sm text-on-surface-variant/80 mb-6 max-w-4xl">Disclaimer: The information provided on Breakthrough Fitness and Nutrition is intended strictly for educational and coaching purposes. Consult your physician or qualified medical professional prior to commencing any high-intensity training regimen or altered nutrition plan.</p><div class="flex flex-col sm:flex-row items-center justify-between gap-4"><p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">© 2024 Breakthrough Fitness and Nutrition. All rights reserved.</p><div class="flex items-center gap-6"><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a></div></div></div></div></footer><script src="shop.js"></script></body></html>
