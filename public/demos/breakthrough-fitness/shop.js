@@ -1,8 +1,8 @@
-/* Breakthrough Fitness demo v4 — localStorage cart wired into the Stitch pages */
+/* Breakthrough Fitness demo v5 — localStorage cart wired into the Stitch pages */
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "bfn-demo-v4-cart";
+  var STORAGE_KEY = "bfn-demo-v5-cart";
 
   var PRODUCTS = [
     {
@@ -14,7 +14,7 @@
       badge: "PDF+Video",
       priceNote: "One-time payment",
       price: 49,
-      image: "images/stitch/stitch-08.jpg",
+      image: "images/stitch/stitch-12.jpg",
       alt: "Digital tablet mockup displaying athletic training protocol and workout charts",
       short: "Periodized strength foundations, progressive load mechanics, video demonstration index, and recovery protocols."
     },
@@ -27,7 +27,7 @@
       badge: "Unisex S-3XL",
       priceNote: "One-time payment",
       price: 34,
-      image: "images/stitch/stitch-09.jpg",
+      image: "images/stitch/stitch-13.jpg",
       alt: "Premium athletic heavyweight obsidian black t-shirt folded on a dark surface",
       short: "Obsidian Black, tri-blend durable cotton, unisex athletic cut featuring the custom Breakthrough chest crest."
     },
@@ -40,7 +40,7 @@
       badge: "One Size",
       priceNote: "One-time payment",
       price: 28,
-      image: "images/stitch/stitch-10.jpg",
+      image: "images/stitch/stitch-14.jpg",
       alt: "Athletic performance snapback hat with embroidered orange emblem",
       short: "Heather gray and matte black panels with a 3D high-density embroidered crest and a moisture-wicking internal headband."
     },
@@ -53,7 +53,7 @@
       badge: "Coach Reviewed",
       priceNote: "One-time payment",
       price: 75,
-      image: "images/stitch/stitch-11.jpg",
+      image: "images/stitch/stitch-15.jpg",
       alt: "Nutrition dashboard on a laptop with meal prep ingredients",
       short: "Intake assessment reviewed by Aaron, with custom macro targets and a meal blueprint."
     },
@@ -66,7 +66,7 @@
       badge: "Bundle Pair",
       priceNote: "One-time payment",
       price: 22,
-      image: "images/stitch/stitch-12.jpg",
+      image: "images/stitch/stitch-16.jpg",
       alt: "Heavy-duty black cotton gym wrist wraps and lifting straps",
       short: "Neoprene padding and heavy traction webbing for pulling work."
     },
@@ -79,7 +79,7 @@
       badge: "Unisex S-XXL",
       priceNote: "One-time payment",
       price: 58,
-      image: "images/stitch/stitch-13.jpg",
+      image: "images/stitch/stitch-17.jpg",
       alt: "Athletic fleece hoodie in deep charcoal with burnt orange hood trim",
       short: "High-neck crossover hood and a double-stitched kangaroo pocket."
     },
@@ -92,7 +92,7 @@
       badge: "Isolate",
       priceNote: "One-time payment",
       price: 54,
-      image: "images/stitch/stitch-14.jpg",
+      image: "images/stitch/stitch-18.jpg",
       alt: "Matte black grass-fed whey protein isolate tub",
       short: "Grass-fed whey isolate. Final formula and inventory come at launch."
     },
@@ -105,7 +105,7 @@
       badge: "90-day",
       priceNote: "One-time payment",
       price: 200,
-      image: "images/stitch/stitch-15.jpg",
+      image: "images/stitch/stitch-19.jpg",
       alt: "Coach cueing an athlete on deadlift form in a private gym",
       short: "Four in-person sessions. Valid for 90 days from purchase at launch."
     }
@@ -306,10 +306,14 @@
     if (typeof window.recalculateTotals === "function") {
       window.recalculateTotals();
     }
+    var n = cartCount(items);
     var summaryCount = document.getElementById("cart-summary-count");
     if (summaryCount) {
-      var n = cartCount(items);
       summaryCount.textContent = n === 1 ? "1 Item" : n + " Items";
+    }
+    var stepper = document.getElementById("cart-stepper-count");
+    if (stepper) {
+      stepper.textContent = n === 1 ? "Items (1)" : "Items (" + n + ")";
     }
   }
 
