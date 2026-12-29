@@ -17,6 +17,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    'business-profile-verification': 'O1mdZ9c5SULPhssswydc2KJyFnTXm_MtTQbLL_CP78g',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
